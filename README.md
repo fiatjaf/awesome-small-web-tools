@@ -11,3 +11,4 @@
   * [templates](https://templates.alhur.es/) - Write markdown templates, render them with data, print.
   * [Archive Extractor](https://extract.me/) - Extract over 70 types of compressed files, such as 7z, zipx, rar, tar, exe, dmg and much more.
   * [Beefree](https://beefree.io) - Design emails from base good-looking templates and download the HTML.
+  * [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) - Check a camera preview in the browser before joining a call.
