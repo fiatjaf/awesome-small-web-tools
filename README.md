@@ -7,6 +7,7 @@
   * [RANDOM.ORG](https://www.random.org/) - Random number generation and simple randomization tools based on _true randomness_.
   * [QR Code Generator](https://www.the-qrcode-generator.com/) - Fast and simple scan and generate QR codes in the browser.
   * [cam-recorder](https://www.cam-recorder.com/) - Record video on your webcam, save it locally.
+  * [LobbyClip](https://www.lobbyclip.com/) - Preview a two-photo layout and download a PNG for free; separate duo-video generation is paid.
   * [Voice Recorder](https://online-voice-recorder.com/) - Record audio on your microphone, save it locally.
   * [templates](https://templates.alhur.es/) - Write markdown templates, render them with data, print.
   * [Archive Extractor](https://extract.me/) - Extract over 70 types of compressed files, such as 7z, zipx, rar, tar, exe, dmg and much more.
